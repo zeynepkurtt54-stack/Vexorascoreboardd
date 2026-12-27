@@ -1,0 +1,12 @@
+name: VexoraScoreboard
+version: 1.0.0
+main: com.yusuf.vexorascoreboard.VexoraScoreboardPlugin
+api-version: "1.21"
+softdepend: [LuckPerms]
+commands:
+  vscore:
+    description: Vexora scoreboard ac/kapat
+    usage: /vscore
+    permission: vexora.score
+    permission-message: Yetkin yok.
+    
